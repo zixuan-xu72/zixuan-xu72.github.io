@@ -2,6 +2,7 @@
   One publication from _publications/ as a list item.
     pub      - the publication
     summary  - true to show the one-line summary (front matter `excerpt`)
+  Front matter `award` adds a prize line under the venue.
 {% endcomment %}
 {%- assign pub = include.pub -%}
 {%- assign paper_url = pub.paperurl | strip -%}
@@ -13,6 +14,9 @@
   <span class="pub-entry__venue"><em>{{ pub.venue }}</em>, {{ pub.date | date: "%Y" }}
     {%- if paper_url != "" %} · <a href="{{ paper_url }}">Paper</a>{% endif %}
     {%- if code_url != "" %} · <a href="{{ code_url }}">Code</a>{% endif %}</span>
+  {%- if pub.award %}
+  <span class="pub-entry__award talk-award"><i class="fa-solid fa-trophy" aria-hidden="true"></i> {{ pub.award }}</span>
+  {%- endif %}
   {%- if include.summary and pub.excerpt %}
   <span class="pub-entry__summary">{{ pub.excerpt | strip_html }}</span>
   {%- endif %}

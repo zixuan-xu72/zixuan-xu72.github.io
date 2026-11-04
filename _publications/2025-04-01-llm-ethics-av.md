@@ -12,6 +12,7 @@ authors: 'Zixuan Xu, Neha Sengar, Tiantian Chen, Hyungchul Chung, Oscar Oviedo-T
 paperurl: 'https://doi.org/10.1016/j.tbs.2025.101039'
 image: '/images/publications/llm-ethics-av.jpg'
 selected: true
+award: 'Outstanding Student Paper Award at the 28th HKSTS International Conference.'
 ---
 
 ## Summary
