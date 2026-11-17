@@ -11,12 +11,12 @@ redirect_from:
 
 ## <span class="section-icon"><i class="fa-solid fa-user" aria-hidden="true"></i></span>About
 
-I am a **final-year Ph.D. candidate at KAIST**, advised by [Prof. Tiantian Chen](https://sites.google.com/view/chentiantian/home), and currently a **Visiting Ph.D. Student at MIT**, working with [Prof. Jinhua Zhao](https://mobility.mit.edu/people/jinhua-zhao/).
+I am a **Ph.D. candidate in Transportation at KAIST**, advised by [Prof. Tiantian Chen](https://sites.google.com/view/chentiantian/home), and currently a **Visiting Ph.D. Student at MIT**, working with [Prof. Jinhua Zhao](https://mobility.mit.edu/people/jinhua-zhao/).
 {: .lead}
 
-My research focuses on **human-centered AI for intelligent and autonomous systems**. I develop adaptive, safety-aware AI assistance that accounts for human needs and environmental context, primarily using intelligent vehicles as a research setting. Beyond system design, I investigate how people interpret and respond to AI, including its implications for human judgment, reliance, and behavior.
+My Ph.D. research focuses on **human-centered autonomous mobility**, developing multimodal and agentic AI methods for safety-aware reasoning, personalized assistance, and human–autonomy interaction. My work combines foundation models, reinforcement learning-based post-training, and human-centered evaluation, primarily in intelligent vehicles.
 
-At MIT, I am extending this work toward **human–autonomy coordination**, developing empirically grounded models to understand how people respond and adapt to autonomous vehicles in shared environments.
+At MIT, I am extending my research toward **human–autonomy coordination**, studying how people respond and adapt to autonomous vehicles in shared environments. Looking ahead, I am interested in extending these approaches to interactive mobile robotics and embodied autonomous systems.
 
 <div class="postdoc-callout">
   <div class="postdoc-callout__body">
@@ -36,27 +36,56 @@ At MIT, I am extending this work toward **human–autonomy coordination**, devel
 
 ## <span class="section-icon"><i class="fa-solid fa-flask" aria-hidden="true"></i></span>Research
 
-My research spans three connected levels: **designing adaptive AI systems, understanding human responses, and investigating interactions at scale.**
+My research connects three areas: **safety-aware intelligence**, **adaptive human–autonomy interaction**, and **coordination in shared mobility environments**.
 {: .section-intro}
 
 <div class="research-grid">
   <div class="research-card research-card--1">
     <span class="research-card__icon"><i class="fa-solid fa-shield-heart" aria-hidden="true"></i></span>
-    <p class="research-card__stage"><span class="research-card__num">01 /</span> Design</p>
-    <h3 class="research-card__title">Adaptive &amp; Safety-Aware AI Assistance</h3>
-    <p class="research-card__text">How can AI determine when to assist, what support to provide, and how to communicate it? I develop personalized AI agents and safety-aware multimodal reasoning methods that integrate human needs, environmental context, and risk. Recent work includes LLM-based personalized driver assistance and severity-aware hazard reasoning through reinforcement learning-based vision–language model training.</p>
+    <h3 class="research-card__title"><span class="research-card__num">01</span>Safety-Aware Multimodal Reasoning</h3>
+    <p class="research-card__question">How can autonomous systems understand complex environments and prioritize safety-critical risks?</p>
+    <p class="research-card__label">Research focus</p>
+    <ul class="research-card__focus">
+      <li>Vision–language models for traffic scene understanding and hazard reasoning</li>
+      <li>Safety-oriented reinforcement learning and model post-training</li>
+      <li>Risk-sensitive evaluation of multimodal AI systems</li>
+    </ul>
+    <div class="research-card__works">
+      <span class="research-card__label">Representative work</span>
+      <a class="work-chip" href="https://hazard-reasoner.github.io/">Hazard-Reasoner <span class="work-chip__meta">Research manuscript</span></a>
+    </div>
   </div>
   <div class="research-card research-card--2">
-    <span class="research-card__icon"><i class="fa-solid fa-people-arrows" aria-hidden="true"></i></span>
-    <p class="research-card__stage"><span class="research-card__num">02 /</span> Interact</p>
-    <h3 class="research-card__title">Human–AI Interaction &amp; Behavioral Adaptation</h3>
-    <p class="research-card__text">How do people interpret and respond to AI assistance, and how does it affect human judgment and behavior? I examine the behavioral and ethical dimensions of human–AI interaction, including reliance, trust, and decision-making, with ongoing work on human-in-the-loop evaluation.</p>
+    <span class="research-card__icon"><i class="fa-solid fa-user-gear" aria-hidden="true"></i></span>
+    <h3 class="research-card__title"><span class="research-card__num">02</span>Adaptive Human–Autonomy Interaction</h3>
+    <p class="research-card__question">How can intelligent systems adapt their assistance and communication to human needs and situational demands?</p>
+    <p class="research-card__label">Research focus</p>
+    <ul class="research-card__focus">
+      <li>Personalized AI agents for driver assistance</li>
+      <li>Context-aware and multimodal human–machine interaction</li>
+      <li>Human-in-the-loop evaluation of attention, behavior, and reliance</li>
+    </ul>
+    <div class="research-card__works">
+      <span class="research-card__label">Representative work</span>
+      <a class="work-chip" href="{{ '/publication/2025-04-15-llm-pda' | relative_url }}">LLM-PDA <span class="work-chip__meta">IEEE ITS Magazine, 2025</span></a>
+      <a class="work-chip" href="{{ '/publication/2026-06-25-llm-hmi-av-survey' | relative_url }}">LLM–HMI Survey <span class="work-chip__meta">Transportation Research Part C, 2026</span></a>
+      <span class="work-chip work-chip--ongoing">Driving-Simulator Evaluation <span class="work-chip__meta">Ongoing</span></span>
+    </div>
   </div>
   <div class="research-card research-card--3">
     <span class="research-card__icon"><i class="fa-solid fa-city" aria-hidden="true"></i></span>
-    <p class="research-card__stage"><span class="research-card__num">03 /</span> Scale <span class="research-card__badge">Emerging Direction</span></p>
-    <h3 class="research-card__title">Human–Autonomy in Sociotechnical Systems</h3>
-    <p class="research-card__text">How do individual interactions between people and autonomous agents develop into broader patterns of coordination and behavior? At MIT, I am exploring empirically grounded human–agent models to simulate heterogeneous responses to autonomous vehicles. In the longer term, I aim to investigate how repeated interactions and mutual adaptation may influence coordination and system-level outcomes in shared environments.</p>
+    <h3 class="research-card__title"><span class="research-card__num">03</span>Human–Autonomy Coordination in Shared Spaces</h3>
+    <p class="research-card__question">How do people and autonomous agents interact, adapt, and coordinate in shared mobility environments?</p>
+    <p class="research-card__label">Research focus</p>
+    <ul class="research-card__focus">
+      <li>Human behavior modeling and heterogeneous responses to autonomous vehicles</li>
+      <li>Agent-based digital twins for human–AV interaction and coordination</li>
+      <li>Future directions in human-aware decision-making for autonomous vehicles and mobile robots</li>
+    </ul>
+    <div class="research-card__works">
+      <span class="research-card__label">Current research</span>
+      <span class="work-chip work-chip--ongoing">Human–AV Interaction Digital Twin <span class="work-chip__meta">Ongoing</span></span>
+    </div>
   </div>
 </div>
 

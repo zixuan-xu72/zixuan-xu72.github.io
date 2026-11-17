@@ -41,7 +41,6 @@
   --card3-bg: #fffbeb;
   --card3-border: #fdecc8;
   --card3-stage: #b45309;
-  --card3-badge-border: #fde68a;
 
   --global-bg-color: var(--page-bg);
   --global-text-color: var(--text);
@@ -82,7 +81,6 @@ html[data-theme="dark"] {
   --card3-bg: #261e10;
   --card3-border: #4a3a17;
   --card3-stage: #fbbf24;
-  --card3-badge-border: #6b5420;
 
   --global-base-color: #22304a;
   --global-bg-color: var(--page-bg);
@@ -397,6 +395,8 @@ html[data-theme="dark"] .social-icons .fa-github {
 }
 
 /* Research cards: one tinted row per theme
+   Each card sets its tone (--tone, --tone-bg, --tone-line); the question,
+   focus list and work chips below all draw on it.
    ========================================================================== */
 
 .research-grid {
@@ -409,9 +409,10 @@ html[data-theme="dark"] .social-icons .fa-github {
   display: grid;
   grid-template-columns: 2.75rem 1fr;
   column-gap: 1rem;
-  padding: 1.15rem 1.2rem 1.2rem;
-  border: 1px solid transparent;
+  padding: 1.2rem 1.3rem 1.1rem 1.2rem;
+  border: 1px solid var(--tone-line);
   border-radius: 12px;
+  background: var(--tone-bg);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 
   > * {
@@ -424,87 +425,159 @@ html[data-theme="dark"] .social-icons .fa-github {
   }
 }
 
+.research-card--1 {
+  --tone: var(--card1-stage);
+  --tone-bg: var(--card1-bg);
+  --tone-line: var(--card1-border);
+}
+
+.research-card--2 {
+  --tone: var(--card2-stage);
+  --tone-bg: var(--card2-bg);
+  --tone-line: var(--card2-border);
+}
+
+.research-card--3 {
+  --tone: var(--card3-stage);
+  --tone-bg: var(--card3-bg);
+  --tone-line: var(--card3-border);
+}
+
 .research-card__icon {
   display: inline-grid;
   grid-column: 1;
-  grid-row: 1 / span 3;
+  grid-row: 1 / span 2;
   place-items: center;
   width: 2.75rem;
   height: 2.75rem;
   border-radius: 12px;
+  background: var(--tone-line);
+  color: var(--tone);
   font-size: 1.05rem;
 }
 
-.research-card--1 {
-  background: var(--card1-bg);
-  border-color: var(--card1-border);
-  .research-card__icon { background: var(--card1-border); color: var(--card1-stage); }
-  .research-card__stage { color: var(--card1-stage); }
-}
-
-.research-card--2 {
-  background: var(--card2-bg);
-  border-color: var(--card2-border);
-  .research-card__icon { background: var(--card2-border); color: var(--card2-stage); }
-  .research-card__stage { color: var(--card2-stage); }
-}
-
-.research-card--3 {
-  background: var(--card3-bg);
-  border-color: var(--card3-border);
-  .research-card__icon { background: var(--card3-border); color: var(--card3-stage); }
-  .research-card__stage { color: var(--card3-stage); }
-}
-
-.page__content .research-card p {
-  margin: 0;
-}
-
-.page__content .research-card__stage {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.45em;
-  margin-bottom: 0.35em;
-  font-size: 0.72em;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.research-card__num {
-  opacity: 0.55;
-}
-
 .page__content .research-card__title {
-  margin: 0 0 0.5em;
+  display: flex;
+  align-items: baseline;
+  gap: 0.55em;
+  margin: 0.1em 0 0.3em;
   color: var(--ink);
   font-size: 1.02em;
   font-weight: 600;
   line-height: 1.3;
 }
 
-.page__content .research-card__text {
-  font-size: 0.88em;
-  line-height: 1.55;
+.research-card__num {
+  flex: none;
+  color: var(--tone);
+  font-size: 0.82em;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
 }
 
-.research-card__badge {
-  padding: 0.12em 0.6em;
-  border: 1px solid var(--card3-badge-border);
-  border-radius: 999px;
-  background: var(--surface);
-  color: var(--card3-stage);
-  font-size: 0.95em;
+.page__content .research-card__question {
+  margin: 0 0 0.9em;
+  color: var(--text);
+  font-size: 0.9em;
+  line-height: 1.5;
+}
+
+.page__content .research-card__label {
+  margin: 0 0 0.35em;
+  color: var(--tone);
+  font-size: 0.68em;
   font-weight: 600;
-  letter-spacing: 0.02em;
-  text-transform: none;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.page__content .research-card__focus {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    position: relative;
+    margin: 0 0 0.2em;
+    padding-left: 1.05em;
+    font-size: 0.88em;
+    line-height: 1.5;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0.6em;
+      left: 0.1em;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--tone);
+      opacity: 0.75;
+    }
+  }
+}
+
+/* Representative work: a row of chips under a hairline */
+.research-card__works {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.85rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--tone-line);
+}
+
+/* The label takes its own row, like "Research focus" above the list */
+.page__content .research-card__works .research-card__label {
+  flex-basis: 100%;
+  margin: 0 0 0.05rem;
+}
+
+.page__content .work-chip {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 0.45em;
+  padding: 0.26em 0.75em;
+  border: 1px solid var(--tone-line);
+  border-radius: 0.95em; /* a pill on one line, a rounded box when it wraps */
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.8em;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.page__content a.work-chip {
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    border-color: var(--tone);
+    color: var(--tone);
+  }
+}
+
+.work-chip__meta {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+/* Not yet a paper: dashed outline, no link */
+.page__content .work-chip--ongoing {
+  border-style: dashed;
+  background: transparent;
 }
 
 /* Phones: icon above the text so the text gets the full card width */
 @media (max-width: $small) {
   .research-card {
     grid-template-columns: 1fr;
+    padding: 1rem 1rem 0.95rem;
 
     > * {
       grid-column: 1;
