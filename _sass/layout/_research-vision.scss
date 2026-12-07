@@ -27,3 +27,16 @@ html[data-theme="dark"] .vision-panel {
 }
 html[data-theme="dark"] .vision-kicker { color: #a6c4d5; }
 html[data-theme="dark"] .vision-sub { color: #bbd1de; }
+
+/* Give homepage cards more room without changing inner-page gutters. */
+@media (max-width: 767px) {
+  .is-home #main { padding-left: 9px; padding-right: 9px; }
+}
+
+@media (max-width: 600px) {
+  .is-home .home-section { padding-left: .875rem; padding-right: .875rem; }
+}
+
+@include breakpoint($large) {
+  .is-home .page { padding-right: 4.5%; }
+}
