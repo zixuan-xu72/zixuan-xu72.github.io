@@ -1,0 +1,29 @@
+.vision-panel{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);align-items:stretch;overflow:hidden;border:1px solid #dbe6ed;border-radius:15px;margin:1.05rem 0 1.2rem;background:#f1f7fa;color:#12273d}
+.vision-copy{padding:clamp(16px,3.0vw,37px);display:flex;flex-direction:column;justify-content:center}
+.vision-kicker{font-size:11px;font-weight:750;text-transform:uppercase;letter-spacing:.16em;color:#45667d;margin:0 0 10px}
+.vision-head{font-size:clamp(24px,2.6vw,33px);font-weight:750;letter-spacing:-.055em;line-height:1.08;margin:0 0 12px!important;color:inherit;border:0!important;padding:0!important}
+.vision-sub{font-size:clamp(13px,1.25vw,17px);line-height:1.45;margin:0 0 15px;color:#395366}
+.vision-pills{display:flex;flex-wrap:wrap;gap:6px}
+.vision-art{min-height:100%;background:#f9fbfa;position:relative;overflow:hidden;margin:0!important;display:grid;align-items:end}
+.vision-art{aspect-ratio:1086/843}.vision-art svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:hidden}
+.page__content .research-card__title {display:block}
+.research-card__dimension {display:block;font-size:.64em;font-weight:750;letter-spacing:.115em;line-height:1.35;text-transform:uppercase;color:var(--tone);margin:0 0 .42em}
+.research-card {scroll-margin-top:100px}
+.vision-pills a {background:#e0ecf3;color:#315469;border-radius:20px;font-size:11px;font-weight:700;padding:4px 9px;text-decoration:none}
+.vision-pills a:nth-child(2){background:#d7f2ed;color:#21665e}
+.vision-pills a:nth-child(3){background:#faedce;color:#805717}
+.vision-pills a:hover {text-decoration:underline}
+.vision-pills a:focus-visible {outline:2px solid currentColor;outline-offset:2px}
+@media (max-width: 680px) {
+  .vision-panel { grid-template-columns: 1fr; margin-bottom: 1rem; }
+  .vision-copy { padding: 18px; }
+  .vision-sub { margin-bottom: 12px; }
+}
+
+html[data-theme="dark"] .vision-panel {
+  background: #182938;
+  border-color: #304858;
+  color: #e7f3fa;
+}
+html[data-theme="dark"] .vision-kicker { color: #a6c4d5; }
+html[data-theme="dark"] .vision-sub { color: #bbd1de; }

@@ -11,18 +11,15 @@ redirect_from:
 
 ## <span class="section-icon"><i class="fa-solid fa-user" aria-hidden="true"></i></span>About
 
-I am a **Ph.D. candidate in Transportation at KAIST**, advised by [Prof. Tiantian Chen](https://sites.google.com/view/chentiantian/home), and currently a **Visiting Ph.D. Student at MIT**, working with [Prof. Jinhua Zhao](https://mobility.mit.edu/people/jinhua-zhao/).
+I’m a **Ph.D. candidate in Transportation at KAIST**, advised by [Prof. Tiantian Chen](https://sites.google.com/view/chentiantian/home), and a **visiting Ph.D. student at MIT**, working with [Prof. Jinhua Zhao](https://mobility.mit.edu/people/jinhua-zhao/).
 {: .lead}
 
-My Ph.D. research focuses on **human-centered autonomous mobility**, developing multimodal and agentic AI methods for safety-aware reasoning, personalized assistance, and human–autonomy interaction. My work combines foundation models, reinforcement learning-based post-training, and human-centered evaluation, primarily in intelligent vehicles.
-
-At MIT, I am extending my research toward **human–autonomy coordination**, studying how people respond and adapt to autonomous vehicles in shared environments. Looking ahead, I am interested in extending these approaches to interactive mobile robotics and embodied autonomous systems.
+My Ph.D. research focuses on **human-centered intelligent vehicles**. I develop multimodal and agentic AI methods for safety-aware reasoning and personalized driver assistance, and evaluate how these systems affect human–autonomy interaction. At MIT, my research focuses on **human–autonomy coordination**: how people respond to and adapt to autonomous vehicles in shared spaces. Looking ahead, I aim to apply these insights to mobile robots and other embodied autonomous systems that operate alongside people.
 
 <div class="postdoc-callout">
   <div class="postdoc-callout__body">
     <p class="postdoc-callout__tag"><span class="postdoc-callout__dot" aria-hidden="true"></span>Open to work</p>
     <p class="postdoc-callout__title">I am seeking postdoctoral opportunities starting in Fall 2027.</p>
-    <p class="postdoc-callout__text">Happy to connect about human-centered AI, human–AI interaction, and human–autonomy coordination.</p>
   </div>
   <div class="postdoc-callout__actions">
     <a class="postdoc-callout__btn" href="mailto:zixuan72@mit.edu"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a>
@@ -36,13 +33,31 @@ At MIT, I am extending my research toward **human–autonomy coordination**, stu
 
 ## <span class="section-icon"><i class="fa-solid fa-flask" aria-hidden="true"></i></span>Research
 
-My research connects three areas: **safety-aware intelligence**, **adaptive human–autonomy interaction**, and **coordination in shared mobility environments**.
+The success of autonomous mobility depends not only on what these systems can do, but also on how they shape human behavior and travel choices. I design and evaluate autonomous systems that interact safely and coordinate with people in shared spaces.
 {: .section-intro}
 
+<aside class="vision-panel" aria-labelledby="vision-title" markdown="0">
+  <div class="vision-copy">
+    <p class="vision-kicker">Research vision</p>
+    <h3 id="vision-title" class="vision-head">Human‑Centered<br>Autonomy</h3>
+    <p class="vision-sub">Designing autonomous intelligence that understands, interacts with, and adapts to humans.</p>
+    <nav class="vision-pills" aria-label="Research areas">
+      <a href="#intelligence">Intelligence</a>
+      <a href="#interaction">Interaction</a>
+      <a href="#coordination">Coordination</a>
+    </nav>
+  </div>
+  <figure class="vision-art">
+    <svg viewBox="0 605 1086 843" preserveAspectRatio="none" role="img" aria-label="Pedestrians, a mobile robot and an autonomous car in a shared urban space">
+      <image href="{{ '/images/research-vision.webp' | relative_url }}" width="1086" height="1448"/>
+    </svg>
+  </figure>
+</aside>
+
 <div class="research-grid">
-  <div class="research-card research-card--1">
+  <div class="research-card research-card--1" id="intelligence">
     <span class="research-card__icon"><i class="fa-solid fa-shield-heart" aria-hidden="true"></i></span>
-    <h3 class="research-card__title"><span class="research-card__num">01</span>Safety-Aware Multimodal Reasoning</h3>
+    <h3 class="research-card__title"><span class="research-card__dimension">Intelligence</span>Safety-Aware Multimodal Reasoning</h3>
     <p class="research-card__question">How can autonomous systems understand complex environments and prioritize safety-critical risks?</p>
     <p class="research-card__label">Research focus</p>
     <ul class="research-card__focus">
@@ -55,9 +70,9 @@ My research connects three areas: **safety-aware intelligence**, **adaptive huma
       <a class="work-chip" href="https://hazard-reasoner.github.io/">Hazard-Reasoner <span class="work-chip__meta">Research manuscript</span></a>
     </div>
   </div>
-  <div class="research-card research-card--2">
+  <div class="research-card research-card--2" id="interaction">
     <span class="research-card__icon"><i class="fa-solid fa-user-gear" aria-hidden="true"></i></span>
-    <h3 class="research-card__title"><span class="research-card__num">02</span>Adaptive Human–Autonomy Interaction</h3>
+    <h3 class="research-card__title"><span class="research-card__dimension">Interaction</span>Adaptive Human–Autonomy Interaction</h3>
     <p class="research-card__question">How can intelligent systems adapt their assistance and communication to human needs and situational demands?</p>
     <p class="research-card__label">Research focus</p>
     <ul class="research-card__focus">
@@ -72,9 +87,9 @@ My research connects three areas: **safety-aware intelligence**, **adaptive huma
       <span class="work-chip work-chip--ongoing">Driving-Simulator Evaluation <span class="work-chip__meta">Ongoing</span></span>
     </div>
   </div>
-  <div class="research-card research-card--3">
+  <div class="research-card research-card--3" id="coordination">
     <span class="research-card__icon"><i class="fa-solid fa-city" aria-hidden="true"></i></span>
-    <h3 class="research-card__title"><span class="research-card__num">03</span>Human–Autonomy Coordination in Shared Spaces</h3>
+    <h3 class="research-card__title"><span class="research-card__dimension">Coordination</span>Human–Autonomy Coordination in Shared Spaces</h3>
     <p class="research-card__question">How do people and autonomous agents interact, adapt, and coordinate in shared mobility environments?</p>
     <p class="research-card__label">Research focus</p>
     <ul class="research-card__focus">
